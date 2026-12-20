@@ -1,0 +1,13 @@
+{
+  "description": "AutoFollow Studio - skrip lokal auto-follow Instagram & X/Twitter untuk terminal/Termux",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "autofollow-studio.js",
+  "name": "autofollow-studio-script",
+  "private": true,
+  "scripts": {
+    "start": "node autofollow-studio.js"
+  },
+  "version": "1.0.24"
+}
