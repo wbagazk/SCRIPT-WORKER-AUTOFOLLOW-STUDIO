@@ -104,6 +104,33 @@ itu berisi cookies kamu: **jangan dibagikan, jangan diunggah ke mana
 pun**. Satu folder hanya untuk satu akun; akun lain pakai folder clone
 terpisah supaya file config dan log-nya tidak saling menimpa.
 
+Sudah terpasang? Update versi berikutnya **otomatis dari menu 8** di terminal — lihat bagian **Update otomatis (menu 8)** tepat di bawah ini, tidak perlu unduh zip lagi.
+
+## Update otomatis (menu 8) — tanpa unduh zip lagi
+
+Versi lama terkunci otomatis: bila ada versi baru, script lama tidak
+bisa dipakai lagi walaupun kamu generate API key baru. Cara termudah:
+buka script di terminal/Termux, pilih menu **8) Update Script
+Worker**, lalu konfirmasi — menu 8 itu yang menjalankan update
+otomatisnya. Folder hasil `git clone` repo ini di-update dengan
+`git pull`, sedangkan hasil zip dari menu Tools menarik file terbaru
+dari website AutoFollow dan mengganti file scriptnya sendiri (file
+lama dicadangkan). Config cookies tidak disentuh di kedua jalur.
+Sesudah update selesai, keluar (menu 9), jalankan ulang script, dan
+generate API key baru. Update berikutnya cukup dari menu 8 di
+terminal, tanpa unduh zip lagi, baik hasil clone maupun zip.
+
+Update manual dari folder script juga bisa:
+
+```bash
+cd ~/SCRIPT-WORKER-AUTOFOLLOW-STUDIO
+git pull
+node autofollow-studio.js
+```
+
+Lalu generate API key baru di menu Tools dan jalankan bot seperti biasa.
+Cookies dan pengaturan kamu tetap tersimpan, tidak perlu diisi ulang.
+
 ## Menjalankan bot
 
 1. Buka web AutoFollow Studio, menu **Tools**, kartu **Script Worker**,
@@ -142,32 +169,7 @@ Menu lain:
   saldo mencapai nominal. Pastikan alamat sesuai jaringan yang dipilih;
   salah jaringan bisa membuat dana hilang.
 - **8) Update Script Worker** — cek versi terbaru dan update dari
-  menu ini (lihat bagian Update di bawah). Keluar ada di menu **9**.
-
-## Update ke versi terbaru
-
-Versi lama terkunci otomatis: bila ada versi baru, script lama tidak
-bisa dipakai lagi walaupun kamu generate API key baru. Cara termudah:
-buka script di terminal/Termux, pilih menu **8) Update Script
-Worker**, lalu konfirmasi — menu 8 itu yang menjalankan update
-otomatisnya. Folder hasil `git clone` repo ini di-update dengan
-`git pull`, sedangkan hasil zip dari menu Tools menarik file terbaru
-dari website AutoFollow dan mengganti file scriptnya sendiri (file
-lama dicadangkan). Config cookies tidak disentuh di kedua jalur.
-Sesudah update selesai, keluar (menu 9), jalankan ulang script, dan
-generate API key baru. Update berikutnya cukup dari menu 8 di
-terminal, tanpa unduh zip lagi, baik hasil clone maupun zip.
-
-Update manual dari folder script juga bisa:
-
-```bash
-cd ~/SCRIPT-WORKER-AUTOFOLLOW-STUDIO
-git pull
-node autofollow-studio.js
-```
-
-Lalu generate API key baru di menu Tools dan jalankan bot seperti biasa.
-Cookies dan pengaturan kamu tetap tersimpan, tidak perlu diisi ulang.
+  menu ini (lihat bagian Update otomatis di atas). Keluar ada di menu **9**.
 
 ## Aturan penting
 
