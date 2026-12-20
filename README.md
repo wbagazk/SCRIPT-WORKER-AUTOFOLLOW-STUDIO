@@ -79,7 +79,8 @@ Saat script jalan, banner **AutoFollow Studio** dan menu ini muncul:
 5) Impor cookies dari link (Salin Cookies Tersimpan di web)
 6) Lihat info user & saldo
 7) Penarikan Otomatis (Auto-Withdraw)
-8) Keluar
+8) Update Script Worker
+9) Keluar
 ```
 
 Cara termudah mengisi cookies:
