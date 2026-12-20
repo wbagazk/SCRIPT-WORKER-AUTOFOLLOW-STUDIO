@@ -1,4 +1,4 @@
-# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.25
+# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.26
 
 ## 1. Pasang Node.js
 
@@ -23,7 +23,7 @@ cd SCRIPT-WORKER-AUTOFOLLOW-STUDIO
 ls autofollow-studio.js
 ```
 
-Untuk update ke versi terbaru, pakai menu **8) Update Script Worker** di script, atau jalankan `git pull` di folder itu.
+Untuk update ke versi terbaru, pakai menu **8) Update Script Worker** di terminal/Termux: menu 8 update otomatis (clone dengan `git pull`, zip dari menu Tools menarik file terbaru dari website AutoFollow), config cookies aman, sesudahnya generate API key baru. Atau jalankan `git pull` manual di folder itu.
 
 ## 3. Siapkan cookies
 
@@ -78,10 +78,14 @@ ini terhubung ke web utama AutoFollow Studio, jadi API key di-generate
 di menu Tools web utama. Info user, saldo, statistik, dan
 akun tertaut PR.Social bisa dilihat di menu **6**. Penarikan saldo
 otomatis diatur di menu **7) Penarikan Otomatis (Auto-Withdraw)**.
-Update versi lewat menu **8) Update Script Worker**: script mengecek
-versi terbaru ke server dan menjalankan `git pull` sesudah konfirmasi,
-config cookies tidak disentuh; sesudahnya jalankan ulang script dan
-generate API key baru. Keluar ada di menu **9**:
+Update versi lewat menu **8) Update Script Worker** di
+terminal/Termux: menu 8 update otomatis — folder hasil `git clone`
+di-update dengan `git pull`, hasil zip dari menu Tools menarik file
+terbaru dari website AutoFollow dan mengganti file scriptnya sendiri
+(file lama dicadangkan). Config cookies tidak disentuh; sesudah
+update keluar (menu **9**), jalankan ulang script, lalu generate API
+key baru. Update berikutnya cukup dari menu 8 ini, tanpa unduh zip
+lagi, baik hasil clone maupun zip. Keluar ada di menu **9**:
 atur nominal per penarikan (USD), metode/jaringan, dan alamat tujuan
 (boleh dikosongkan untuk memakai alamat tersimpan di PR.Social), lalu
 aktifkan. Selama bot jalan saldo dicek tiap 15 menit; saldo mencapai
@@ -224,3 +228,22 @@ skrip (ditambah terus/append, tanpa cookies, token, atau API key). Kalau
 bot berhenti tiba-tiba atau errornya sudah tergulir jauh, buka file itu
 dan lihat baris-baris terakhir; bagian itulah yang dikirim bila melapor
 ke admin. Jangan kirim `autofollow-studio.config.json` (berisi cookies).
+
+## Tombol Ctrl+C di Termux (stop bot)
+
+Bot dihentikan dengan **Ctrl+C**. Di Termux cara cepatnya: tahan
+tombol **Volume Bawah** lalu tekan **C** di keyboard.
+
+Supaya tombol **CTRL** muncul di baris tombol tambahan Termux,
+jalankan sekali:
+
+```bash
+mkdir -p ~/.termux
+echo "extra-keys = [['ESC','/','-','HOME','UP','END','PGUP'],['TAB','CTRL','ALT','LEFT','DOWN','RIGHT','PGDN']]" >> ~/.termux/termux.properties
+termux-reload-settings
+```
+
+Sesudah itu tekan tombol **CTRL** di baris tambahan lalu **C** untuk
+menghentikan bot. Bila `~/.termux/termux.properties` sudah punya
+baris `extra-keys`, edit baris yang ada (tambahkan `'CTRL'`), jangan
+menambah baris kedua, lalu jalankan `termux-reload-settings`.

@@ -7,7 +7,7 @@ dari PR.Social, mengerjakannya memakai cookies akun kamu, lalu
 mengonfirmasikannya ke PR.Social. Saldo, statistik, dan akun tertaut
 ditampilkan di dalam script.
 
-Versi saat ini: **v1.0.25**
+Versi saat ini: **v1.0.26**
 
 > Script ini hanya bisa dipakai akun AutoFollow Studio yang sudah aktif
 > (donasi permanen atau paket aktif). Setiap kali bot dijalankan, kamu
@@ -147,10 +147,15 @@ Menu lain:
 
 Versi lama terkunci otomatis: bila ada versi baru, script lama tidak
 bisa dipakai lagi walaupun kamu generate API key baru. Cara termudah:
-buka script, pilih menu **8) Update Script Worker**, lalu konfirmasi.
-Script mengecek versi terbaru ke server dan menjalankan `git pull`
-untukmu; config cookies tidak disentuh. Sesudah update selesai,
-keluar (menu 9), jalankan ulang script, dan generate API key baru.
+buka script di terminal/Termux, pilih menu **8) Update Script
+Worker**, lalu konfirmasi — menu 8 itu yang menjalankan update
+otomatisnya. Folder hasil `git clone` repo ini di-update dengan
+`git pull`, sedangkan hasil zip dari menu Tools menarik file terbaru
+dari website AutoFollow dan mengganti file scriptnya sendiri (file
+lama dicadangkan). Config cookies tidak disentuh di kedua jalur.
+Sesudah update selesai, keluar (menu 9), jalankan ulang script, dan
+generate API key baru. Update berikutnya cukup dari menu 8 di
+terminal, tanpa unduh zip lagi, baik hasil clone maupun zip.
 
 Update manual dari folder script juga bisa:
 
@@ -203,3 +208,23 @@ reserved. Script ini hanya boleh dipakai oleh pengguna AutoFollow Studio
 yang berhak, untuk akunnya sendiri. Menyalin, mengubah, membagikan
 ulang, atau menjualnya dilarang.
 Lihat [LICENSE](LICENSE) untuk ketentuan lengkapnya.
+
+## Tombol Ctrl+C di Termux (stop bot)
+
+Bot dihentikan dengan **Ctrl+C**. Di Termux cara cepatnya: tahan
+tombol **Volume Bawah** lalu tekan **C** di keyboard.
+
+Supaya tombol **CTRL** muncul di baris tombol tambahan Termux,
+jalankan sekali:
+
+```bash
+mkdir -p ~/.termux
+echo "extra-keys = [['ESC','/','-','HOME','UP','END','PGUP'],['TAB','CTRL','ALT','LEFT','DOWN','RIGHT','PGDN']]" >> ~/.termux/termux.properties
+termux-reload-settings
+```
+
+Sesudah itu baris tombol tambahan berisi tombol **CTRL**: tekan
+**CTRL** lalu **C** untuk menghentikan bot. Bila file
+`~/.termux/termux.properties` sudah punya baris `extra-keys`, edit
+baris yang ada itu (tambahkan `'CTRL'` ke daftarnya) jangan menambah
+baris `extra-keys` kedua, lalu jalankan `termux-reload-settings`.
