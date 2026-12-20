@@ -7,7 +7,7 @@ dari PR.Social, mengerjakannya memakai cookies akun kamu, lalu
 mengonfirmasikannya ke PR.Social. Saldo, statistik, dan akun tertaut
 ditampilkan di dalam script.
 
-Versi saat ini: **v1.0.24**
+Versi saat ini: **v1.0.25**
 
 > Script ini hanya bisa dipakai akun AutoFollow Studio yang sudah aktif
 > (donasi permanen atau paket aktif). Setiap kali bot dijalankan, kamu
@@ -140,12 +140,19 @@ Menu lain:
   jalan saldo dicek tiap 15 menit dan penarikan diajukan otomatis saat
   saldo mencapai nominal. Pastikan alamat sesuai jaringan yang dipilih;
   salah jaringan bisa membuat dana hilang.
+- **8) Update Script Worker** — cek versi terbaru dan update dari
+  menu ini (lihat bagian Update di bawah). Keluar ada di menu **9**.
 
 ## Update ke versi terbaru
 
 Versi lama terkunci otomatis: bila ada versi baru, script lama tidak
-bisa dipakai lagi walaupun kamu generate API key baru. Update dari
-folder script:
+bisa dipakai lagi walaupun kamu generate API key baru. Cara termudah:
+buka script, pilih menu **8) Update Script Worker**, lalu konfirmasi.
+Script mengecek versi terbaru ke server dan menjalankan `git pull`
+untukmu; config cookies tidak disentuh. Sesudah update selesai,
+keluar (menu 9), jalankan ulang script, dan generate API key baru.
+
+Update manual dari folder script juga bisa:
 
 ```bash
 cd ~/SCRIPT-WORKER-AUTOFOLLOW-STUDIO
@@ -176,7 +183,7 @@ Cookies dan pengaturan kamu tetap tersimpan, tidak perlu diisi ulang.
 
 - **API key ditolak** — key sudah lewat 15 menit atau sudah pernah
   dipakai. Generate key baru di menu Tools, lalu jalankan lagi.
-- **Versi lama tidak bisa dipakai** — update dulu dengan `git pull`
+- **Versi lama tidak bisa dipakai** — update dulu lewat menu **8) Update Script Worker**
   seperti di atas, API key baru saja tidak cukup.
 - **Cookies PR.Social kedaluwarsa** — login ulang di pr.social, salin
   cookies terbaru, ganti lewat menu 2 atau impor ulang lewat menu 5.

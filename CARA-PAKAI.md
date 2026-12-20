@@ -1,4 +1,4 @@
-# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.24
+# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.25
 
 ## 1. Pasang Node.js
 
@@ -23,7 +23,7 @@ cd SCRIPT-WORKER-AUTOFOLLOW-STUDIO
 ls autofollow-studio.js
 ```
 
-Untuk update ke versi terbaru, jalankan `git pull` di folder itu.
+Untuk update ke versi terbaru, pakai menu **8) Update Script Worker** di script, atau jalankan `git pull` di folder itu.
 
 ## 3. Siapkan cookies
 
@@ -77,7 +77,11 @@ Istirahat Otomatis — sama seperti Worker web) ditanyakan singkat saat
 ini terhubung ke web utama AutoFollow Studio, jadi API key di-generate
 di menu Tools web utama. Info user, saldo, statistik, dan
 akun tertaut PR.Social bisa dilihat di menu **6**. Penarikan saldo
-otomatis diatur di menu **7) Penarikan Otomatis (Auto-Withdraw)**:
+otomatis diatur di menu **7) Penarikan Otomatis (Auto-Withdraw)**.
+Update versi lewat menu **8) Update Script Worker**: script mengecek
+versi terbaru ke server dan menjalankan `git pull` sesudah konfirmasi,
+config cookies tidak disentuh; sesudahnya jalankan ulang script dan
+generate API key baru. Keluar ada di menu **9**:
 atur nominal per penarikan (USD), metode/jaringan, dan alamat tujuan
 (boleh dikosongkan untuk memakai alamat tersimpan di PR.Social), lalu
 aktifkan. Selama bot jalan saldo dicek tiap 15 menit; saldo mencapai
