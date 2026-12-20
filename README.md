@@ -194,5 +194,5 @@ Panduan lebih lengkap ada di [CARA-PAKAI.md](CARA-PAKAI.md).
 Copyright (c) 2026 Wirdiyan Bagas Kusumashadi (WBK). All rights
 reserved. Script ini hanya boleh dipakai oleh pengguna AutoFollow Studio
 yang berhak, untuk akunnya sendiri. Menyalin, mengubah, membagikan
-ulang, membungkus jadi aplikasi/GUI lain, atau menjualnya dilarang.
+ulang, atau menjualnya dilarang.
 Lihat [LICENSE](LICENSE) untuk ketentuan lengkapnya.
