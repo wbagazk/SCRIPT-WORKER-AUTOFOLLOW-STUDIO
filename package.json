@@ -9,5 +9,5 @@
   "scripts": {
     "start": "node autofollow-studio.js"
   },
-  "version": "1.0.26"
+  "version": "1.0.27"
 }

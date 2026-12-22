@@ -1,4 +1,4 @@
-# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.26
+# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.27
 
 ## 1. Pasang Node.js
 
@@ -13,17 +13,13 @@ Cek versi: `node --version` (harus v18 ke atas).
 
 ## 2. Unduh skrip
 
-Clone repo ini, lalu masuk ke foldernya. Di Termux:
+Unduh file `autofollow-studio.js` dari halaman Script Worker web AutoFollow,
+simpan di folder yang mudah diakses. Di Termux misalnya folder home:
 
 ```bash
-pkg install git
 cd ~
-git clone https://github.com/wbagazk/SCRIPT-WORKER-AUTOFOLLOW-STUDIO.git
-cd SCRIPT-WORKER-AUTOFOLLOW-STUDIO
 ls autofollow-studio.js
 ```
-
-Untuk update ke versi terbaru, pakai menu **8) Update Script Worker** di terminal/Termux: menu 8 update otomatis (clone dengan `git pull`, zip dari menu Tools menarik file terbaru dari website AutoFollow), config cookies aman, sesudahnya generate API key baru. Atau jalankan `git pull` manual di folder itu.
 
 ## 3. Siapkan cookies
 
@@ -54,7 +50,7 @@ node autofollow-studio.js
 ```
 
 Banner **AutoFollow Studio** dan menu akan muncul. Cara termudah mengisi
-cookies: di menu **Tools** web, kartu **Script Worker**, tekan **Salin Cookies
+cookies: di halaman **Script Worker** web tekan **Salin Cookies
 Tersimpan**, lalu di skrip pilih menu **5) Impor cookies dari link** dan
 tempel tautannya — cookies tersimpan di profil web kamu terpasang
 otomatis (tautan sekali pakai, berlaku 15 menit, jangan dibagikan;
@@ -73,17 +69,19 @@ kedaluwarsa, ganti lagi lewat menu yang sama.
 Tidak ada menu Pengaturan. Jaringan (Instagram saja / X saja / keduanya)
 dan **pengaturan Worker** (Kecepatan Jeda Otomasi, Batas Aksi / Siklus,
 Istirahat Otomatis — sama seperti Worker web) ditanyakan singkat saat
-**Jalankan bot** (kosong = pakai terakhir/bawaan). Server tidak bisa dipilih: script
-ini terhubung ke web utama AutoFollow Studio, jadi API key di-generate
-di menu Tools web utama. Info user, saldo, statistik, dan
+**Jalankan bot** (kosong = pakai terakhir/bawaan). Server tidak bisa dipilih: server
+**tertanam dari asal unduhan** — zip dari web utama menunjuk
+autofollow.wbk.my.id, zip dari staging menunjuk
+staging.autofollow.wbk.my.id — jadi API key di-generate di halaman
+Script Worker web asal unduhan itu. Info user, saldo, statistik, dan
 akun tertaut PR.Social bisa dilihat di menu **6**. Penarikan saldo
 otomatis diatur di menu **7) Penarikan Otomatis (Auto-Withdraw)**.
-Update versi lewat menu **8) Update Script Worker** di
-terminal/Termux: menu 8 update otomatis — folder hasil `git clone`
+Update versi lewat menu **8) Update Script Worker** di terminal:
+menu ini update otomatis — folder hasil `git clone` repo resmi
 di-update dengan `git pull`, hasil zip dari menu Tools menarik file
-terbaru dari website AutoFollow dan mengganti file scriptnya sendiri
-(file lama dicadangkan). Config cookies tidak disentuh; sesudah
-update keluar (menu **9**), jalankan ulang script, lalu generate API
+terbaru dari website AutoFollow dan mengganti file skrip ini sendiri
+(file lama dicadangkan, config cookies tidak disentuh). Sesudah
+update keluar (menu **9**), jalankan ulang skrip, lalu generate API
 key baru. Update berikutnya cukup dari menu 8 ini, tanpa unduh zip
 lagi, baik hasil clone maupun zip. Keluar ada di menu **9**:
 atur nominal per penarikan (USD), metode/jaringan, dan alamat tujuan
@@ -98,7 +96,7 @@ membuat dana hilang.
 
 Setiap kali akan menjalankan bot:
 
-1. Buka menu **Tools** di web AutoFollow, kartu **Script Worker**, generate API key skrip
+1. Buka **halaman Script Worker** di web AutoFollow, generate API key skrip
    (`afscript_...`). Key berlaku **15 menit** dan **sekali pakai**.
 2. Di skrip pilih menu **1) Jalankan bot**.
 3. Skrip menampilkan info user & saldo PR.Social, lalu meminta API key —
@@ -201,7 +199,39 @@ pakai terakhir/bawaan, tersimpan di file konfigurasi):
   follow sukses **per platform** sebelum otomatis istirahat.
 - **Istirahat Otomatis (menit)** (bawaan **60**, rentang 1-240) —
   durasi istirahat saat batas siklus penuh; sesudahnya bot **lanjut
-  otomatis**. Ketik mis. `50 60` untuk batas 50 + istirahat 60 menit.
+  otomatis**. Batas dan istirahat ditanyakan terpisah, satu per satu.
+
+Contoh tampilan saat Jalankan bot (satu pengaturan per baris ke bawah,
+Enter = tetap memakai nilai sekarang):
+
+```text
+Pengaturan bot:
+Jaringan:
+  1) Instagram saja
+  2) X/Twitter saja
+  3) Instagram + X/Twitter
+Sekarang: Instagram + X/Twitter
+Pilih jaringan (1-3, Enter = tetap):
+
+Kecepatan Jeda Otomasi:
+  1) Sangat Lambat (22-30 detik)
+  2) Lambat (15-22 detik)
+  3) Normal (10-15 detik) - Rekomendasi
+  4) Cepat (8-10 detik)
+  5) Sangat Cepat (6-8 detik)
+Sekarang: Normal (10-15 detik) - Rekomendasi
+Pilih kecepatan (1-5, Enter = tetap):
+
+Batas Aksi / Siklus:
+  Sekarang: 50 follow sukses per platform
+  Isi angka 1-100, Enter = tetap
+Batas Aksi / Siklus:
+
+Istirahat Otomatis:
+  Sekarang: 60 menit
+  Isi angka 1-240 menit, Enter = tetap
+Istirahat Otomatis (menit):
+```
 
 Jadi bot **tidak** istirahat tiap 10 tugas (itu perilaku v1.0.7 yang
 sudah diganti): istirahat terpicu setelah **batas aksi per siklus
@@ -229,21 +259,10 @@ bot berhenti tiba-tiba atau errornya sudah tergulir jauh, buka file itu
 dan lihat baris-baris terakhir; bagian itulah yang dikirim bila melapor
 ke admin. Jangan kirim `autofollow-studio.config.json` (berisi cookies).
 
-## Tombol Ctrl+C di Termux (stop bot)
+## Catatan v1.0.27
 
-Bot dihentikan dengan **Ctrl+C**. Di Termux cara cepatnya: tahan
-tombol **Volume Bawah** lalu tekan **C** di keyboard.
-
-Supaya tombol **CTRL** muncul di baris tombol tambahan Termux,
-jalankan sekali:
-
-```bash
-mkdir -p ~/.termux
-echo "extra-keys = [['ESC','/','-','HOME','UP','END','PGUP'],['TAB','CTRL','ALT','LEFT','DOWN','RIGHT','PGDN']]" >> ~/.termux/termux.properties
-termux-reload-settings
-```
-
-Sesudah itu tekan tombol **CTRL** di baris tambahan lalu **C** untuk
-menghentikan bot. Bila `~/.termux/termux.properties` sudah punya
-baris `extra-keys`, edit baris yang ada (tambahkan `'CTRL'`), jangan
-menambah baris kedua, lalu jalankan `termux-reload-settings`.
+Tampilan pengaturan saat Jalankan bot diubah jadi vertikal: jaringan,
+kecepatan jeda, Batas Aksi / Siklus, dan Istirahat Otomatis ditanyakan
+satu per satu ke bawah, tiap pilihan satu baris bernomor, nilai
+sekarang jelas, Enter mempertahankan nilai lama. Logika, nilai
+bawaan, dan rentang tidak berubah.

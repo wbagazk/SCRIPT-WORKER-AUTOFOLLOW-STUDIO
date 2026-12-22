@@ -7,7 +7,7 @@ dari PR.Social, mengerjakannya memakai cookies akun kamu, lalu
 mengonfirmasikannya ke PR.Social. Saldo, statistik, dan akun tertaut
 ditampilkan di dalam script.
 
-Versi saat ini: **v1.0.26**
+Versi saat ini: **v1.0.27**
 
 > Script ini hanya bisa dipakai akun AutoFollow Studio yang sudah aktif
 > (donasi permanen atau paket aktif). Setiap kali bot dijalankan, kamu
@@ -136,10 +136,10 @@ Cookies dan pengaturan kamu tetap tersimpan, tidak perlu diisi ulang.
 1. Buka web AutoFollow Studio, menu **Tools**, kartu **Script Worker**,
    generate API key. Key berlaku 15 menit dan sekali pakai.
 2. Di script pilih menu **1) Jalankan bot**.
-3. Pilih jaringan (Instagram saja / X saja / keduanya) dan pengaturan
-   Worker: Kecepatan Jeda Otomasi, Batas Aksi / Siklus (bawaan 50), dan
-   Istirahat Otomatis (bawaan 60 menit). Tekan Enter saja untuk memakai
-   pengaturan terakhir/bawaan.
+3. Pengaturan ditanyakan satu per satu ke bawah: jaringan (Instagram
+   saja / X saja / keduanya), Kecepatan Jeda Otomasi, Batas Aksi /
+   Siklus (bawaan 50), dan Istirahat Otomatis (bawaan 60 menit).
+   Tekan Enter saja untuk memakai pengaturan terakhir/bawaan.
 4. Script menampilkan info user dan saldo PR.Social, lalu meminta API
    key. Tempel key yang baru kamu generate.
 5. Bot mulai mengerjakan tugas follow. Setiap tugas tampil sebagai blok
