@@ -7,7 +7,7 @@ dari PR.Social, mengerjakannya memakai cookies akun kamu, lalu
 mengonfirmasikannya ke PR.Social. Saldo, statistik, dan akun tertaut
 ditampilkan di dalam script.
 
-Versi saat ini: **v1.0.27**
+Versi saat ini: **v2.0.0**
 
 > Script ini hanya bisa dipakai akun AutoFollow Studio yang sudah aktif
 > (donasi permanen atau paket aktif). Setiap kali bot dijalankan, kamu
@@ -80,7 +80,8 @@ Saat script jalan, banner **AutoFollow Studio** dan menu ini muncul:
 6) Lihat info user & saldo
 7) Penarikan Otomatis (Auto-Withdraw)
 8) Update Script Worker
-9) Keluar
+9) Dashboard Lokal (web)
+10) Keluar
 ```
 
 Cara termudah mengisi cookies:
@@ -116,7 +117,7 @@ otomatisnya. Folder hasil `git clone` repo ini di-update dengan
 `git pull`, sedangkan hasil zip dari menu Tools menarik file terbaru
 dari website AutoFollow dan mengganti file scriptnya sendiri (file
 lama dicadangkan). Config cookies tidak disentuh di kedua jalur.
-Sesudah update selesai, keluar (menu 9), jalankan ulang script, dan
+Sesudah update selesai, keluar (menu 10), jalankan ulang script, dan
 generate API key baru. Update berikutnya cukup dari menu 8 di
 terminal, tanpa unduh zip lagi, baik hasil clone maupun zip.
 
@@ -137,8 +138,10 @@ Cookies dan pengaturan kamu tetap tersimpan, tidak perlu diisi ulang.
    generate API key. Key berlaku 15 menit dan sekali pakai.
 2. Di script pilih menu **1) Jalankan bot**.
 3. Pengaturan ditanyakan satu per satu ke bawah: jaringan (Instagram
-   saja / X saja / keduanya), Kecepatan Jeda Otomasi, Batas Aksi /
-   Siklus (bawaan 50), dan Istirahat Otomatis (bawaan 60 menit).
+   saja / X saja / keduanya), Kecepatan Jeda Otomasi, lalu Batas dan
+   Istirahat: pilih **Ikuti PR.Social** (istirahat mengikuti batas per
+   jam/harian PR.Social) atau **Atur manual** (Batas Aksi / Siklus
+   bawaan 50, Istirahat Otomatis bawaan 60 menit).
    Tekan Enter saja untuk memakai pengaturan terakhir/bawaan.
 4. Script menampilkan info user dan saldo PR.Social, lalu meminta API
    key. Tempel key yang baru kamu generate.
@@ -162,14 +165,24 @@ Menu lain:
 
 - **6) Lihat info user & saldo** — info akun, saldo, statistik, dan akun
   tertaut PR.Social.
-- **7) Penarikan Otomatis (Auto-Withdraw)** — atur nominal per penarikan
-  (USD), metode/jaringan, dan alamat tujuan (boleh dikosongkan untuk
+- **7) Penarikan Otomatis (Auto-Withdraw)** — pilih Nominal tetap (USD)
+  atau Maksimal (seluruh saldo yang ada saat itu, minimal $0.1),
+  metode/jaringan, dan alamat tujuan (boleh dikosongkan untuk
   memakai alamat tersimpan di PR.Social), lalu aktifkan. Selama bot
   jalan saldo dicek tiap 15 menit dan penarikan diajukan otomatis saat
-  saldo mencapai nominal. Pastikan alamat sesuai jaringan yang dipilih;
-  salah jaringan bisa membuat dana hilang.
+  saldo mencapai nominal, atau seluruh saldo pada mode Maksimal.
+  Pastikan alamat sesuai jaringan yang dipilih; salah jaringan bisa
+  membuat dana hilang.
 - **8) Update Script Worker** — cek versi terbaru dan update dari
-  menu ini (lihat bagian Update otomatis di atas). Keluar ada di menu **9**.
+  menu ini (lihat bagian Update otomatis di atas). Kalau menu 8 bilang
+  repo sudah paling baru tapi tampilan masih versi lama, file kamu
+  sebenarnya sudah ter-update: tekan 10) Keluar, jalankan ulang, lalu
+  generate API key baru. Cookies dan config tidak perlu diisi ulang.
+- **9) Dashboard Lokal (web)** — tampilan seperti web utama, dibuka di
+  browser perangkat ini dari alamat localhost yang dicetak terminal
+  (token acak per jalan wajib dipakai). Mulai/stop follow, pengaturan,
+  saldo, log, Penarikan Otomatis, dan cookies dari halaman itu.
+  Keluar ada di menu **10**.
 
 ## Aturan penting
 

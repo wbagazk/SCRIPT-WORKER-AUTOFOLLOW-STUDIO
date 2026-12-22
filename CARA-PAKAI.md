@@ -1,4 +1,4 @@
-# Cara Pakai — Skrip Lokal AutoFollow Studio v1.0.27
+# Cara Pakai — Skrip Lokal AutoFollow Studio v2.0.0
 
 ## 1. Pasang Node.js
 
@@ -81,10 +81,11 @@ menu ini update otomatis — folder hasil `git clone` repo resmi
 di-update dengan `git pull`, hasil zip dari menu Tools menarik file
 terbaru dari website AutoFollow dan mengganti file skrip ini sendiri
 (file lama dicadangkan, config cookies tidak disentuh). Sesudah
-update keluar (menu **9**), jalankan ulang skrip, lalu generate API
+update keluar (menu **10**), jalankan ulang skrip, lalu generate API
 key baru. Update berikutnya cukup dari menu 8 ini, tanpa unduh zip
-lagi, baik hasil clone maupun zip. Keluar ada di menu **9**:
-atur nominal per penarikan (USD), metode/jaringan, dan alamat tujuan
+lagi, baik hasil clone maupun zip. Keluar ada di menu **10**. Menu 7:
+pilih Nominal tetap atau Maksimal (seluruh saldo saat itu, minimal
+$0.1), metode/jaringan, dan alamat tujuan
 (boleh dikosongkan untuk memakai alamat tersimpan di PR.Social), lalu
 aktifkan. Selama bot jalan saldo dicek tiap 15 menit; saldo mencapai
 nominal -> satu penarikan diajukan, berikutnya menunggu yang berjalan
@@ -266,3 +267,29 @@ kecepatan jeda, Batas Aksi / Siklus, dan Istirahat Otomatis ditanyakan
 satu per satu ke bawah, tiap pilihan satu baris bernomor, nilai
 sekarang jelas, Enter mempertahankan nilai lama. Logika, nilai
 bawaan, dan rentang tidak berubah.
+
+## Catatan v2.0.0
+
+Update besar: Dashboard Lokal (web) di menu **9**: tampilan seperti web utama,
+dibuka di browser dari alamat localhost yang dicetak terminal
+(token acak per jalan wajib dipakai, hanya bisa dibuka dari
+perangkat ini). Fiturnya sesuai script: mulai/stop follow,
+pengaturan jaringan, kecepatan, Batas dan Istirahat (termasuk
+mengikuti PR.Social), info saldo, log, Penarikan Otomatis, dan
+cookies. API key tetap diminta saat Jalankan bot dan tidak
+disimpan. Keluar sekarang menu **10**.
+
+Batas dan Istirahat juga bisa mengikuti PR.Social: pilih
+**Ikuti PR.Social** saat Jalankan bot, istirahat mengikuti batas
+per jam/harian PR.Social; atau tetap atur manual seperti biasa.
+
+Penarikan Otomatis sekarang bisa **Nominal tetap** atau **Maksimal**:
+mode Maksimal menarik seluruh saldo yang ada saat itu (minimal $0.1,
+atau minimum metode PR.Social bila lebih tinggi), diatur di menu 7
+atau Dashboard Lokal. Pilihan yang sama ada di web pada bagian
+Penarikan Otomatis.
+
+Menu 8 sekarang memeriksa versi file di disk: kalau file sudah
+ter-update tapi tampilan masih versi lama, keluar (menu 10) lalu
+jalankan ulang `node autofollow-studio.js`, generate API key baru.
+Cookies dan config tidak perlu diisi ulang.
