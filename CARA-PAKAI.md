@@ -1,4 +1,4 @@
-# Cara Pakai — Skrip Lokal AutoFollow Studio v2.0.0
+# Cara Pakai — Skrip Lokal AutoFollow Studio v2.0.1
 
 ## 1. Pasang Node.js
 
@@ -276,8 +276,11 @@ dibuka di browser dari alamat localhost yang dicetak terminal
 perangkat ini). Fiturnya sesuai script: mulai/stop follow,
 pengaturan jaringan, kecepatan, Batas dan Istirahat (termasuk
 mengikuti PR.Social), info saldo, log, Penarikan Otomatis, dan
-cookies. API key tetap diminta saat Jalankan bot dan tidak
-disimpan. Keluar sekarang menu **10**.
+cookies. Pengaturan dan Penarikan Otomatis di dashboard
+langsung tersimpan otomatis setiap diubah, tanpa tombol simpan;
+notifikasi sukses/gagal muncul di pojok kanan atas. API key tetap
+diminta saat Jalankan bot dan tidak disimpan. Keluar sekarang
+menu **10**.
 
 Batas dan Istirahat juga bisa mengikuti PR.Social: pilih
 **Ikuti PR.Social** saat Jalankan bot, istirahat mengikuti batas
@@ -293,3 +296,11 @@ Menu 8 sekarang memeriksa versi file di disk: kalau file sudah
 ter-update tapi tampilan masih versi lama, keluar (menu 10) lalu
 jalankan ulang `node autofollow-studio.js`, generate API key baru.
 Cookies dan config tidak perlu diisi ulang.
+
+## Catatan v2.0.1
+
+Pengaturan dan Penarikan Otomatis di Dashboard Lokal (menu **9**)
+langsung tersimpan otomatis setiap diubah, tanpa tombol simpan;
+notifikasi sukses/gagal muncul di pojok kanan atas. Sesudah update,
+keluar (menu **10**), jalankan ulang skrip, lalu generate API key
+baru. Cookies dan config tidak perlu diisi ulang.

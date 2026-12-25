@@ -7,7 +7,7 @@ dari PR.Social, mengerjakannya memakai cookies akun kamu, lalu
 mengonfirmasikannya ke PR.Social. Saldo, statistik, dan akun tertaut
 ditampilkan di dalam script.
 
-Versi saat ini: **v2.0.0**
+Versi saat ini: **v2.0.1**
 
 > Script ini hanya bisa dipakai akun AutoFollow Studio yang sudah aktif
 > (donasi permanen atau paket aktif). Setiap kali bot dijalankan, kamu
@@ -182,7 +182,9 @@ Menu lain:
   browser perangkat ini dari alamat localhost yang dicetak terminal
   (token acak per jalan wajib dipakai). Mulai/stop follow, pengaturan,
   saldo, log, Penarikan Otomatis, dan cookies dari halaman itu.
-  Keluar ada di menu **10**.
+  Pengaturan dan Penarikan Otomatis di dashboard langsung tersimpan
+  otomatis setiap diubah, tanpa tombol simpan; notifikasi sukses/gagal
+  muncul di pojok kanan atas. Keluar ada di menu **10**.
 
 ## Aturan penting
 
